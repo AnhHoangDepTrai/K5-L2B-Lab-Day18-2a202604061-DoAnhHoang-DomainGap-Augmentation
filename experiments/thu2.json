@@ -1,0 +1,10 @@
+{
+  "note": "Giảm synthetic từ 200 xuống 100 để kiểm tra ảnh mô phỏng ít hơn có cải thiện AP50 ảnh thật không.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
